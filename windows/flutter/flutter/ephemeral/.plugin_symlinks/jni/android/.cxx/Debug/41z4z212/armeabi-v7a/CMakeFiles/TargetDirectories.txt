@@ -1,0 +1,3 @@
+C:/Users/msc_c/AppData/Local/Pub/Cache/hosted/pub.dev/jni-1.0.0/android/.cxx/Debug/41z4z212/armeabi-v7a/CMakeFiles/jni.dir
+C:/Users/msc_c/AppData/Local/Pub/Cache/hosted/pub.dev/jni-1.0.0/android/.cxx/Debug/41z4z212/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/msc_c/AppData/Local/Pub/Cache/hosted/pub.dev/jni-1.0.0/android/.cxx/Debug/41z4z212/armeabi-v7a/CMakeFiles/rebuild_cache.dir

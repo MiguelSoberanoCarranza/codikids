@@ -1,0 +1,8 @@
+# ninja log v5
+1	72	7977537679736478	CMakeFiles/jni.dir/include/dart_api_dl.c.o	6ac1787acd0c42a6
+15	120	7977537680235222	CMakeFiles/jni.dir/dartjni.c.o	b830def92fca1dbb
+7	227	7977537681285115	CMakeFiles/jni.dir/third_party/global_jni_env.c.o	37b77a043f672359
+227	337	7977537682329606	E:/Código/Codikids/codikids/build/jni/intermediates/cxx/Debug/41z4z212/obj/x86/libdartjni.so	16b69cf179215886
+4	160	7978199611127553	E:/Código/Codikids/codikids/build/jni/intermediates/cxx/Debug/41z4z212/obj/x86/libdartjni.so	16b69cf179215886
+7	206	7978202235865655	E:/Código/Codikids/codikids/build/jni/intermediates/cxx/Debug/41z4z212/obj/x86/libdartjni.so	16b69cf179215886
+4	211	7978248613155488	E:/Código/Codikids/codikids/build/jni/intermediates/cxx/Debug/41z4z212/obj/x86/libdartjni.so	16b69cf179215886
